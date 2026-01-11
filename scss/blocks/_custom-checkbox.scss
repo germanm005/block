@@ -1,0 +1,45 @@
+.custom-checkbox {
+    $root: &;
+
+    &__input {
+        &:checked~.custom-checkbox__label {
+            border-color: $color-blue;
+            color: $color-blue;
+        }
+    }
+
+    &__label {
+        display: block;
+        padding: 8px;
+        text-align: center;
+        user-select: none;
+        border: 1px solid $color-dim-gray;
+        border-radius: 4px;
+        color: $color-dim-gray;
+        transition: background-color $transition-300, color $transition-300, border-color $transition-300;
+
+        @include vp-1023 {
+            padding: 8px 10px;
+        }
+
+        &:hover,
+        &:focus-visible {
+            background-color: $color-dim-gray;
+            color: $color-white;
+        }
+    }
+
+    &__text {
+        display: block;
+        padding: 0;
+        margin: 0;
+        font-weight: 400;
+        font-size: 13px;
+        line-height: 16px;
+
+        @include vp-1023 {
+            font-size: 12px;
+            line-height: 14px;
+        }
+    }
+}

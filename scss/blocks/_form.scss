@@ -1,0 +1,18 @@
+.form {
+    border-top: 1px solid #000000;
+    padding: 28px 0 0;
+
+    @include vp-1023 {
+        padding: 32px 0 0;
+    }
+
+    &__checkbox {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 11px 14px;
+
+        @include vp-1023 {
+            gap: 10px 10px;
+        }
+    }
+}

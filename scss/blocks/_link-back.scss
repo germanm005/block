@@ -1,0 +1,15 @@
+.link-back {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 300;
+  color: $color-suva-grey;
+  transition: $transition-300;
+
+  &:focus-visible,
+  &:hover {
+    color: $color-blue;
+  }
+}
